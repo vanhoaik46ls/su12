@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ôn Thi Lịch Sử 12 - Chương Trình Mới</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Sử 12</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showSection('home')">Trang Chủ</a></li>
+                <li class="dropdown">
+                    <a href="#">Chuyên Đề</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#" onclick="showSection('topic1')">Chủ Đề 1</a></li>
+                        <li><a href="#" onclick="showSection('topic2')">Chủ Đề 2</a></li>
+                        <li><a href="#" onclick="showSection('topic3')">Chủ Đề 3</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" onclick="showSection('quiz')">Trắc Nghiệm</a></li>
+                <li><a href="#" onclick="showSection('flashcard')">Ghi Nhớ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="content-section">
+            <div class="hero">
+                <h1>Web Ôn Thi Lịch Sử 12</h1>
+                <p>Hệ thống kiến thức trọng tâm bám sát chương trình giáo dục phổ thông 2018.</p>
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="showSection('topic1')">Bắt đầu ôn tập</button>
+                    <button class="btn-secondary" onclick="showSection('quiz')">Làm Quiz ngay</button>
+                </div>
+            </div>
+            <div class="summary-cards">
+                <div class="card" onclick="showSection('topic1')">
+                    <h3>Chủ đề 1</h3>
+                    <p>Thế giới trong và sau Chiến tranh lạnh</p>
+                </div>
+                <div class="card" onclick="showSection('topic2')">
+                    <h3>Chủ đề 2</h3>
+                    <p>ASEAN - Những chặng đường lịch sử</p>
+                </div>
+                <div class="card" onclick="showSection('topic3')">
+                    <h3>Chủ đề 3</h3>
+                    <p>Cách mạng 8/1945 & Kháng chiến cứu nước</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="topic1" class="content-section" style="display:none;">
+            <h2>Chủ đề 1: Thế giới trong và sau Chiến tranh lạnh</h2>
+            <div class="theory-box">
+                <h3>1. Liên hợp quốc</h3>
+                <ul>
+                    <li><strong>Bối cảnh:</strong> Cuối CTTG II, các nước Đồng minh muốn duy trì hòa bình thế giới.</li>
+                    <li><strong>Sự thành lập:</strong> 24/10/1945, Hiến chương chính thức có hiệu lực.</li>
+                    <li><strong>Mục tiêu:</strong> Duy trì hòa bình, an ninh thế giới; thúc đẩy quan hệ hữu nghị.</li>
+                </ul>
+                <h3>2. Trật tự thế giới hai cực I-an-ta</h3>
+                <ul>
+                    <li><strong>Hình thành:</strong> Hội nghị I-an-ta (2/1945) phân chia phạm vi ảnh hưởng giữa Mỹ và Liên Xô.</li>
+                    <li><strong>Sụp đổ:</strong> 1991, sự tan rã của Liên Xô chấm dứt trật tự hai cực.</li>
+                </ul>
+                <h3>3. Xu thế sau Chiến tranh lạnh</h3>
+                <p>Thế giới chuyển sang xu thế <strong>Đa cực</strong>, lấy phát triển kinh tế làm trung tâm, đối thoại và hợp tác quốc tế.</p>
+            </div>
+            <button class="btn-primary" onclick="startQuiz('topic1')">Làm Quiz Chủ đề 1</button>
+        </section>
+
+        <section id="topic2" class="content-section" style="display:none;">
+            <h2>Chủ đề 2: ASEAN - Những chặng đường lịch sử</h2>
+            <div class="theory-box">
+                <h3>1. Hoàn cảnh ra đời</h3>
+                <p>Thành lập ngày 8/8/1967 tại Băng Cốc (Thái Lan) với 5 nước sáng lập: Indonesia, Malaysia, Philippines, Singapore, Thái Lan.</p>
+                <h3>2. Các giai đoạn phát triển</h3>
+                <ul>
+                    <li><strong>1967-1976:</strong> Thành lập và bước đầu phát triển.</li>
+                    <li><strong>1976-1999:</strong> Mở rộng thành viên (ASEAN 10).</li>
+                    <li><strong>2015-nay:</strong> Xây dựng Cộng đồng ASEAN.</li>
+                </ul>
+                <h3>3. Ba trụ cột Cộng đồng ASEAN</h3>
+                <ul>
+                    <li>Cộng đồng Chính trị - An ninh (APSC).</li>
+                    <li>Cộng đồng Kinh tế (AEC).</li>
+                    <li>Cộng đồng Văn hóa - Xã hội (ASCC).</li>
+                </ul>
+            </div>
+            <button class="btn-primary" onclick="startQuiz('topic2')">Làm Quiz Chủ đề 2</button>
+        </section>
+
+        <section id="topic3" class="content-section" style="display:none;">
+            <h2>Chủ đề 3: Lịch sử Việt Nam (1945 - nay)</h2>
+            <div class="theory-box">
+                <h3>1. Cách mạng tháng Tám (1945)</h3>
+                <p>Thời cơ "nghìn năm có một". 2/9/1945, Bác Hồ đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa.</p>
+                <h3>2. Kháng chiến chống Pháp (1945-1954)</h3>
+                <p>Chiến thắng Điện Biên Phủ (1954) lừng lẫy năm châu, buộc Pháp ký Hiệp định Giơ-ne-vơ.</p>
+                <h3>3. Kháng chiến chống Mỹ (1954-1975)</h3>
+                <p>Đại thắng mùa Xuân 1975 với chiến dịch Hồ Chí Minh lịch sử, thống nhất đất nước.</p>
+                <h3>4. Bảo vệ Tổ quốc sau 1975</h3>
+                <p>Chiến tranh biên giới Tây Nam (1975-1979) và phía Bắc (1979-1989). Đấu tranh bảo vệ chủ quyền Biển Đông (2014).</p>
+            </div>
+            <button class="btn-primary" onclick="startQuiz('topic3')">Làm Quiz Chủ đề 3</button>
+        </section>
+
+        <section id="quiz" class="content-section" style="display:none;">
+            <div class="quiz-container">
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div id="question-box">
+                    <h3 id="question-text">Câu hỏi sẽ hiện ở đây</h3>
+                    <div id="answer-options" class="answer-grid"></div>
+                </div>
+                <div id="quiz-result" style="display:none;">
+                    <h2>Kết quả</h2>
+                    <p id="score-text"></p>
+                    <p id="comment-text"></p>
+                    <button class="btn-primary" onclick="showSection('home')">Quay lại trang chủ</button>
+                    <button class="btn-secondary" id="retry-btn">Làm lại</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="flashcard" class="content-section" style="display:none;">
+            <h2>Flashcard Ghi Nhớ Nhanh</h2>
+            <div class="flashcard-wrapper">
+                <div class="flashcard" id="current-flashcard" onclick="flipCard()">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front" id="fc-front">Mặt trước</div>
+                        <div class="flashcard-back" id="fc-back">Mặt sau</div>
+                    </div>
+                </div>
+                <div class="flashcard-controls">
+                    <button onclick="prevCard()">Trước</button>
+                    <button onclick="nextCard()">Tiếp theo</button>
+                </div>
+            </div>
+
+            <hr>
+            <h2>Mốc Thời Gian Tiêu Biểu</h2>
+            <div class="timeline">
+                <div class="timeline-item"><span>1945</span> Cách mạng tháng Tám thành công.</div>
+                <div class="timeline-item"><span>1954</span> Chiến thắng Điện Biên Phủ.</div>
+                <div class="timeline-item"><span>1975</span> Giải phóng hoàn toàn miền Nam.</div>
+                <div class="timeline-item"><span>1986</span> Việt Nam bắt đầu công cuộc Đổi mới.</div>
+                <div class="timeline-item"><span>2015</span> Chính thức thành lập Cộng đồng ASEAN.</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Ôn thi Lịch sử 12 - Chúc các sĩ tử thi tốt!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
